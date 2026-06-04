@@ -1,16 +1,48 @@
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🍗 HavChick
 
-Currently, two official plugins are available:
+### Онлайн-меню для семейного кафе
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**HavChick** — это современное онлайн-меню для уютного семейного кафе, разработанное специально для мобильных устройств. Гости могут удобно просматривать блюда по категориям, искать нужное и переходить на страницу каждого блюда с подробной информацией и рекомендациями.
 
-## React Compiler
+> 📱 **Проект оптимизирован исключительно для мобильных устройств (до 480px). На десктопе отображение не гарантируется.**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+[![Demo](https://img.shields.io/badge/🌐_Demo-havchick--cafe.web.app-BF0603?style=for-the-badge)](https://havchick-cafe.web.app/)
 
-## Expanding the ESLint configuration
+</div>
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ✨ Возможности
+
+- 📂 **Категории** — быстрая навигация по разделам меню прямо из шапки
+- 🔍 **Поиск** — мгновенный поиск блюд по названию с выпадающим списком
+- 📄 **Страница товара** — фото, название, цена, состав и рекомендованные блюда
+- 📱 **Только мобильная версия** — спроектирован исключительно под смартфоны (max-width: 480px)
+- 🔝 **Sticky header** — шапка скрывается при прокрутке вниз и появляется при прокрутке вверх
+
+---
+
+## 🛠 Стек
+
+| Технология | Описание |
+|---|---|
+| ⚛️ React | UI библиотека |
+| ⚡ Vite | Сборщик проекта |
+| 🔥 Firebase Firestore | База данных (категории и товары) |
+| 🌐 Firebase Hosting | Хостинг |
+| 🎨 SCSS | Стили |
+| 🔀 React Router | Навигация |
+
+---
+
+## 🌐 Demo
+
+👉 [havchick-cafe.web.app](https://havchick-cafe.web.app/)
+
+---
+
+<div align="center">
+  Сделано с ❤️ для кафе HavChick
+</div>
