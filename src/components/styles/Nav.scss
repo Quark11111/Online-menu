@@ -1,0 +1,30 @@
+@use 'config';
+
+$red-color: #BF0603;
+$yellow-color: #FFB703;
+$text-color: #FFFFFF;
+$text-price-color: #000000;
+
+
+
+
+@media (max-width: 480px) {
+    .nav {
+    max-width: 480px;
+    width: 100%;
+    margin: 15px 0;
+    padding: 0 10px;
+    font-family: config.$main-font;
+    font-weight: 600;
+    font-size: 24px;
+    display: flex;
+    justify-content: space-between;
+    &__name {
+        color: $red-color;
+        text-decoration: none;
+        &-accent {
+            color:$yellow-color;
+        }
+    }
+}
+}

@@ -1,0 +1,57 @@
+@use 'config';
+
+$red-color: #BF0603;
+$yellow-color: #FFB703;
+$text-color: #FFFFFF;
+$text-price-color: #000000;
+
+@media (max-width: 480px) {
+    .home {
+    max-width: 480px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 10px;
+    font-family: config.$main-font;
+    font-weight: 600;
+    font-size: 24px;
+    display: flex;
+    flex-direction: column;
+    height: min-content;
+
+    &__category-title {
+        color: $red-color;
+        font-family: config.$main-font;
+        font-size: 30px;
+    }
+    &__catalog {
+        display: flex;
+        flex-wrap: wrap;
+        flex: 1;
+        justify-content: space-around;
+
+        &-card {
+            border-radius: 12px;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 5px;
+            text-decoration: none;
+        }
+        img {
+           width: 150px;
+           height: 150px;
+       }
+    }
+    &__product-name {
+        color: $red-color;
+        font-family: config.$main-font;
+        font-size: 18px;
+    }
+
+    &__product-price {
+        font-size: 18px;
+        color: $text-price-color;
+    }
+}
+}
